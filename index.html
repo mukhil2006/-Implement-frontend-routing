@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Custom client-side frontend router demonstration in Vanilla JavaScript. Features dynamic routes, route guards, transitions, and stunning glassmorphic UI.">
+  <title>FluxRoute - Advanced Frontend Router</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons for modern visuals -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- Ambient background elements -->
+  <div class="blob-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="app-container">
+    <!-- Navigation Header -->
+    <header class="app-header">
+      <div class="nav-logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-wind"></i>
+        </div>
+        <span class="logo-text">Flux<span class="logo-accent">Route</span></span>
+      </div>
+      
+      <nav class="app-nav">
+        <a href="/" class="nav-link" data-route><i class="fa-solid fa-house"></i> Home</a>
+        <a href="/profile" class="nav-link" data-route><i class="fa-solid fa-user"></i> Profile</a>
+        <a href="/dashboard" class="nav-link" data-route><i class="fa-solid fa-chart-simple"></i> Dashboard</a>
+        <a href="/settings" class="nav-link" data-route><i class="fa-solid fa-gear"></i> Settings</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Auth Button -->
+        <button id="auth-btn" class="btn btn-secondary">
+          <i class="fa-solid fa-arrow-right-to-bracket"></i> <span>Login</span>
+        </button>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon dark-icon"></i>
+          <i class="fa-solid fa-sun light-icon"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Injection Area -->
+    <main id="app" class="app-content">
+      <!-- Pages will be rendered here by the router -->
+      <div class="page-loader">
+        <div class="spinner"></div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>© 2026 FluxRoute. Built with Vanilla JS & CSS. Custom client-side router.</p>
+    </footer>
+  </div>
+
+  <!-- Global Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Main Application Script -->
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
